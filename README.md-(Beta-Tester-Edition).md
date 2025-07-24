@@ -26,6 +26,7 @@ A simple, focused Obsidian plugin that creates thoughtful weekly summaries from 
 **Recommended:**
 - 16GB RAM for larger models
 - SSD storage for better performance
+- A folder in your Obsidian instance where you keep all daily notes, such as `/journal/daily-folder` 
 
 ## ✨ Core Features
 
